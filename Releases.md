@@ -1,3 +1,11 @@
+# 3.0.5
+
+- Cache Lua modules as they are used so later starts can load compiled code. Outdated or unreadable caches are rebuilt automatically.
+
+For manual updates, remove old .luac files before copying the new scripts.
+
+***
+
 # 3.0.4
 
 Small improvement to system to reduce memory usage while in use.
